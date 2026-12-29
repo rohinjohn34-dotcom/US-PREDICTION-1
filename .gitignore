@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.env
+backend/catboost_info/
+data/properties.parquet
+data/sale_events.parquet
+data/cleaned_sales.csv
