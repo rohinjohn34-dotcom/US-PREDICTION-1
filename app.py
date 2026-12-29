@@ -9,8 +9,6 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-
 FRONTEND_DIST = BASE_DIR / "frontend" / "dist"
 MODEL_DIR = BASE_DIR / "models"
 DATA_FILE = BASE_DIR / "data" / "residential_sales.csv"
